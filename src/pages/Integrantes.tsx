@@ -1,6 +1,5 @@
 import { integrantes } from '../data/Integrantes';
 import IntegranteCard from '../components/integrantes/IntegranteCard';
-import Title from '../components/home/Title';
 
 export default function Integrantes() {
     return (

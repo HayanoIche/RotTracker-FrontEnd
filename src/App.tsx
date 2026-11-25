@@ -4,7 +4,6 @@ import LayoutBase from './layouts/LayoutBase.tsx';
 import LayoutAplicacao from './layouts/LayoutAplicacao.tsx';
 
 import ScrollToTop from './components/common/ScrollToTop.tsx';
-import PageTitle from './components/common/PageTitle';
 
 import Home from './pages/Home.tsx';
 import Sobre from './pages/Sobre.tsx';
